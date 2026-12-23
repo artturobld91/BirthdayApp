@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#EAE6F2"/>
+  <circle cx="300" cy="270" r="125" fill="#C5B8DC" fill-opacity="0.6"/>
+  <path d="M300 185 L318 248 L382 266 L318 284 L300 347 L282 284 L218 266 L282 248 Z" fill="#FAF6F0"/>
+  <text x="300" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#3B3152">Photo Memory 06</text>
+</svg>

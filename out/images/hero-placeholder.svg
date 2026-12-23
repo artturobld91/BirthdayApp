@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E7D8"/>
+      <stop offset="50%" stop-color="#EDD2BC"/>
+      <stop offset="100%" stop-color="#DFB69A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#FFF8EE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFF8EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="390" r="320" fill="url(#sun)"/>
+  <rect x="44" y="44" width="712" height="912" rx="340" stroke="#C85A32" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="6 8"/>
+  <!-- Decorative botanical arcs -->
+  <path d="M180 760 C260 660, 540 660, 620 760" stroke="#C85A32" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+  <circle cx="400" cy="400" r="115" fill="#FFFDF9" fill-opacity="0.82" stroke="#C85A32" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M400 330 L414 378 L462 392 L414 406 L400 454 L386 406 L338 392 L386 378 Z" fill="#C85A32" fill-opacity="0.75"/>
+  <text x="400" y="590" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#3A2A22" letter-spacing="1">Your Portrait Here</text>
+  <text x="400" y="638" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#6E5547">Replace /public/images/hero-placeholder.svg</text>
+  <text x="400" y="668" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#8B6E5E">or click "Preview Photo" below to test an image</text>
+</svg>

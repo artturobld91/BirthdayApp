@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 560" fill="none">
+  <rect width="750" height="560" fill="#E8EFEA"/>
+  <circle cx="375" cy="240" r="120" fill="#A6C1B1" fill-opacity="0.6"/>
+  <rect x="255" y="210" width="240" height="140" rx="28" fill="#FAF6F0" stroke="#4A6B5D" stroke-width="2" stroke-opacity="0.4"/>
+  <text x="375" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2E443B">Photo Memory 02</text>
+</svg>
