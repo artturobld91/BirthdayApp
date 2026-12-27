@@ -1,0 +1,19 @@
+# Dependencies and build outputs
+node_modules
+.next
+out
+
+# Git & OS files
+.git
+.gitignore
+.DS_Store
+
+# Environment files (pass secrets at runtime, never bake into registry images)
+.env*
+!.env.example
+
+# Logs & docs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+README.md

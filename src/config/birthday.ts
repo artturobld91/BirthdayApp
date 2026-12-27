@@ -39,9 +39,9 @@ export const BIRTHDAY_CONFIG = {
   fullName: "Ximena",
   ageOrMilestone: "Otro año más de vida y cada vez te pones mas bonita. Te amo mucho.",
   birthdayDate: "Mexico City Edition",
-  heroHeadline: "HBD Ximena!",
+  heroHeadline: "HBDay Amor!",
   heroSubheadline:
-    "El dia de hoy es completamente tuyo. Amor, escoje donde comeremos y te celebraremos, escoje tu regalo, y dime en donde y que quieres que hagamos en la tarde. — Yo me voy a encargar de hacerte feliz.",
+    "Ya casi se acerca tu cumple hermosa. Amor este año me vas a ayudar, escoje donde comeremos y te celebraremos, escoje tu regalo, y dime en donde y que quieres que hagamos en la tarde. — Yo me voy a encargar de hacerte feliz.",
   senderName: "With all my love",
   heroPhoto: {
     src: "/images/Ximena12.jpg",
@@ -68,7 +68,7 @@ export const BIRTHDAY_CONFIG = {
         "A sleek and lightweight laptop that combines performance and style, perfect for work, creativity, and staying connected.",
       tag: "Timeless",
       emoji: "✨",
-      image: "/images/MacBookAir13.png",
+      image: "/images/macbookair.jpeg",
     },
     {
       id: "gift-getaway",
@@ -234,7 +234,7 @@ export const BIRTHDAY_CONFIG = {
     },
     {
       id: "mem-7",
-      src: "/images/Ximena7.jpg",
+      src: "/images/XimArt.jpg",
       alt: "Afternoon stroll",
       caption: "Asi de feliz y bonita te quiero ver siempre.",
       date: "Spring",
